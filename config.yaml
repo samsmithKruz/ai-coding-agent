@@ -1,0 +1,40 @@
+# AI Coding Agent Configuration
+
+# Gemini settings
+llm:
+  model: gemini-2.0-flash
+  temperature: 0.3
+  max_tokens: 4096
+
+# File patterns to ignore during exploration
+ignore_patterns:
+  - node_modules
+  - .git
+  - .env
+  - .vscode
+  - __pycache__
+  - dist
+  - build
+
+# File types to read
+read_extensions:
+  - .js
+  - .json
+  - .html
+  - .css
+  - .yaml
+  - .yml
+
+# Output settings
+output:
+  dir: output
+  backup_dir: .agent_backup
+  plan_file: plan.json
+  summary_file: summary.md
+  log_file: agent.log
+
+# Agent behavior
+agent:
+  interactive: true
+  ask_confirmation: true
+  create_backup: true

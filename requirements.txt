@@ -1,0 +1,12 @@
+# Gemini API
+google-generativeai>=0.3.0
+
+# Beautiful console output
+rich>=13.7.0
+
+# Configuration
+PyYAML>=6.0
+python-dotenv>=1.0.0
+
+# File operations (built-in but good to have explicitly)
+pathlib>=1.0.1
